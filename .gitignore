@@ -55,7 +55,6 @@ windows/
 web/
 ios/
 android/
-.vscode/*
 icons/
 coverage/*
 installers/*
@@ -65,3 +64,5 @@ installers/*
 # Testing Files & Folders
 test-hive-storage
 /logs
+config.bat
+node_modules
